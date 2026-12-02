@@ -167,3 +167,60 @@ Checked against branch feat/xparallel-ai-verse-founding-identities, head commit 
 - Registry Service Provider Evaluation Program and evaluated-provider list: https://newgtldprogram.icann.org/en/application-rounds/round2/rsp
 - Board-approved 2026 Base Registry Agreement (12 March 2026): https://itp.cdn.icann.org/en/files/registry-agreements/base-registry-agreement-12-03-2026-en.pdf
 - ICANN 2026 Round Resources: https://newgtldprogram.icann.org/en/application-rounds/round2/resources
+## Monthly monitoring log — 2 December 2026
+
+### Official ICANN status
+
+- String Confirmation Day occurred on 17 November 2026. ICANN's updated 17 November announcement reports 1,606 applications proceeding after replacement selection, 152 applications switching to replacement strings, 226 contention sets, 705 applications in contention, and 46 Applicant Support Program applications proceeding. Use the updated announcement rather than the earlier same-day snapshot where counts differ.
+- The APS Statistics page was last published on 2 December 2026 at 17:09 UTC. It currently reports 481 applicants, 1,615 total applications, 1,127 unique strings, 9 variants, 1,523 Active applications, 92 Withdrawn, zero Contracted, zero Delegated, and zero objections/appeals displayed. APS says it is updated regularly but not in real time; contention statistics are not yet populated.
+- **Exact .ecs status remains UNVERIFIED.** The APS Applications page is the authoritative source and its user guide describes searching by Primary String and downloading filtered CSV results. In this monitoring run the interactive JavaScript search and complete CSV export could not be executed. The visible portal rendering is not a complete search result. Therefore no conclusion is made that .ecs was or was not applied for. Exact primary-string and replacement-string records, applicant identity, application ID, and current status remain unresolved. Re-run a complete APS search by Primary String for ecs and inspect all replacement-string records and detail pages when interactive access is available.
+- String Evaluation began on String Confirmation Day. ICANN identifies Geographic Names Identification, String Similarity Evaluation, Name Collision Initial Assessment, safeguard assessment, and (if triggered) Singular/Plural Notification Evaluation.
+- Community application comments and objections are open through 16 March 2027. GAC Member Early Warnings are also due by 16 March 2027. Singular/Plural Notifications may be submitted within 30 days of 17 November 2026 (check the official form for the precise cutoff and time zone; nominal 30-day date is 17 December 2026).
+- The first refund window's 65% withdrawal deadline passed on 27 November 2026.
+- ICANN still describes the Prioritization Draw as expected in the first half of 2027, with exact date to be determined. String Evaluation Results and the start dates for Applicant/Application Evaluation and contention resolution have not been confirmed in the official milestones reviewed.
+- No official opening date for a subsequent gTLD application round has been announced. Do not describe the next round as open or give it a date.
+
+### Current requirements and readiness
+
+- Latest authoritative Applicant Guidebook located: V3-2026.10.07, dated 7 October 2026.
+- Standard 2026-round gTLD evaluation fee remains USD 227,000 per application, before conditional evaluations, objections/appeals, legal, RSP and operational costs.
+- The 2026 Applicant Support Program closed to new applications on 19 December 2025. Qualified supported applicants were eligible for a 75–85% evaluation-fee reduction and non-financial assistance. XParallel cannot newly enter the closed 2026 ASP process; future-round support terms are unknown.
+- The applying entity must be an eligible legal entity (not a natural person or sole proprietorship), duly established and in good standing, with required background-screening disclosures and authority to act as registry operator. Governance, ownership, directors, officers, material shareholders and parent/control relationships must be documented.
+- Under the Standard financial profile, the applicant must demonstrate long-term funding, financial statements and projections, a three-year operating plan, and at least USD 50,000 plus 25% of the application fee per applied-for string in cash and cash equivalents, subject to a USD 300,000 cap. For one application at USD 227,000, this is USD 106,750. It is an application financial-readiness threshold, not the total cost of operating a registry.
+- ICANN's evaluated RSP list was updated on 30 November 2026 and continues to change. Examples with Main RSP evaluation cleared include AFNIC, Alibaba Cloud, Beijing Tele-info, CIRA, CentralNic Registry, Google Registry, CORE, Identity Digital, GoDaddy Registry, JPRS, Nominet, SIDN, Tucows Registry Services and others. Some organizations have only particular service categories cleared; check the exact Main, DNS, DNSSEC, Proxy and IDN status before any future selection. The 2026 RSP application period closed 12 August 2026. For a $0/month startup, plan around a currently evaluated external RSP rather than attempting to become an RSP in-house. The RSP evaluation fee schedule for an organization seeking its own evaluation was USD 68,500–92,000, depending on applicant count; this is separate from the gTLD applicant fee.
+- Core registry obligations include DNS and DNSSEC, EPP, RDAP/registration-data publication, data escrow, continuity and emergency transition, registry performance SLAs, registrar agreements, rights-protection mechanisms, security and DNS Abuse response. The applicant must plan for abuse reporting, resourced investigation and timely response, zone scanning, and statistical reporting for phishing, malware, botnets, pharming, and spam used to deliver other DNS abuse.
+- The 2026 Base Registry Agreement was approved by the ICANN Board on 12 March 2026 and is the relevant contractual baseline for successful 2026-round applicants.
+
+### Founding-name policy: what exists and what does not
+
+- **No present right exists** to oneai.ecs or xparallel.ecs; neither is reserved, registered, or guaranteed by this project. ICANN does not provide pre-registration or reservations for future gTLD second-level names.
+- The strongest conditional future operator mechanism is Specification 5, Section 3.2 of the 2026 Base Registry Agreement: a registry operator may register and activate up to 500 names at all levels that are necessary for operation or promotion of its TLD. The operator must itself act as the Registered Name Holder and must use an accredited registrar or self-allocate subject to the relevant RAA and ICANN policy obligations. These registrations count as transactions for registry-level fees. The 500-name cap is cumulative across a TLD Set. Whether either proposed label qualifies requires a genuine operational/promotional rationale and legal/policy review; this is not an automatic founder privilege.
+- Specification 5, Section 3.3 allows additional names to be withheld from registration, but withheld names cannot be activated in DNS. They may later be released only subject to the Registry Agreement, including rights-protection mechanisms. Withholding is not ownership or a promise of later allocation.
+- The Trademark Clearinghouse remains the relevant rights-protection system. A future Sunrise opportunity would depend on a qualifying trademark right, a valid TMCH record/Signed Mark Data file, the actual registry launch schedule, and the applicable Sunrise rules. No OneAI/XParallel trademark or TMCH entitlement has been verified in this roadmap.
+- The Qualified Launch Program can permit up to 100 names to third parties before or during Sunrise for TLD promotion, subject to Sunrise List checks and restrictions; it is not a general founder reservation. An Approved Launch Program is a separate ICANN-authorization path for a launch process. Any launch policy must not circumvent Sunrise or third-party rights.
+- A Generic String TLD may not limit registration eligibility exclusively to one person/entity and its affiliates. ECS's intended meaning, string classification, community basis (if any), and appropriate registration policy remain unresolved. Do not assume a closed-generic exemption or that calling the namespace a community makes it eligible for Community Priority Evaluation.
+
+### Parallel ecosystem implementation check
+
+Checked the existing branch feat/xparallel-ai-verse-founding-identities, tree/head commit 78ab718735e491ac228855d117ffd040be080033:
+
+- Stable keys oneai.core and xparallel.verse remain in xparallel/identity_directory.py. Their preferred .ecs labels remain proposed_unregistered, verification remains unverified, and endpoint bindings are empty.
+- GET /verse/identities is present behind the existing authenticated read-role check.
+- xparallel/identity_bindings.py provides a SQLite development foundation for create/list/revoke of HTTPS endpoint bindings. New bindings are endpoint_unverified; a challenge is generated, but no external proof verifier is configured.
+- The inspected xparallel/server.py imports the identity directory but not the binding module; no HTTP binding route is evidenced. The tree contains tests/test_identity_directory.py but no dedicated tests/test_identity_bindings.py. Roaming identity therefore remains partially scaffolded, not end-to-end operational or production-verified.
+- No identity-key changes, DNS/provider operations, purchases, application submissions, paid commitments, merges to main, or production deployments were made in this monitoring update.
+
+### Official sources checked 2 December 2026
+
+- APS Applications: https://newgtldprogram-aps.icann.org/applications
+- APS Statistics (last published 2 December 2026, 17:09 UTC): https://newgtldprogram-aps.icann.org/statistics
+- APS Help and update behavior: https://newgtldprogram-aps.icann.org/help
+- APS User Guide (String Confirmation Day edition): https://newgtldprogram.icann.org/sites/default/files/documents/aps-user-guide-en.pdf
+- ICANN updated String Confirmation Day announcement (17 November 2026): https://www.icann.org/en/announcements/details/icann-confirms-2026-round-applications-input-and-objections-period-begins-updated-17-11-2026-en
+- 2026 Round overview and Applicant Guidebook: https://newgtldprogram.icann.org/en/application-rounds/round2
+- Applicant Support Program: https://newgtldprogram.icann.org/en/application-rounds/round2/asp
+- gTLD evaluation fee FAQ: https://newgtldprogram.icann.org/en/application-rounds/round2/2026-round-general/gtld-evaluation-fee/faqs
+- Evaluated RSP list (last updated 30 November 2026): https://newgtldprogram-2026-documents.icann.org/rsp-documents/rsp-applications.html
+- RSP program: https://newgtldprogram.icann.org/en/application-rounds/round2/rsp
+- Board-approved 2026 Base Registry Agreement (12 March 2026): https://itp.cdn.icann.org/en/files/registry-agreements/base-registry-agreement-12-03-2026-en.pdf
+- 2026 Trademark Clearinghouse Requirements: https://www.icann.org/en/system/files/files/tmch-requirements-12mar26-en.pdf
