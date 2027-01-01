@@ -1,6 +1,7 @@
 export const metadata = {
   title: "PRO-FILE — Azali Bol",
   description: "Professional profile, engineering experience and independent technology work by Azali Bol.",
+  alternates: { canonical: "/pro-file/azali-bol" },
 };
 
 const projects = [
