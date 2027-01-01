@@ -4,8 +4,8 @@ const appOrigin = getPublicAppUrl();
 
 export const metadata = {
   metadataBase: new URL(appOrigin),
-  title: "Axaliai Assistant",
-  description: "Lovable-style AI assistant interface for the Axaliai XParallel project",
+  title: "Axaliai — General AI Infrastructure",
+  description: "Axaliai is an evolving AI infrastructure ecosystem for connected intelligence, orchestration and interoperability.",
   alternates: {
     canonical: "/",
   },
@@ -13,7 +13,7 @@ export const metadata = {
     title: "Axaliai Assistant",
     description: "AI assistant interface for the Axaliai XParallel project",
     url: "/",
-    siteName: "Axaliai Assistant",
+    siteName: "Axaliai",
     type: "website",
   },
 };
