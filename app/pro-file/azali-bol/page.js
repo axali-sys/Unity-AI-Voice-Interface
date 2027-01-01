@@ -22,7 +22,7 @@ export default function ProfilePage() {
       <p className="profile-eyebrow">ENGINEERING · ANALYSIS · TECHNOLOGY</p>
       <div className="profile-hero-grid">
         <div><h1>Ideas shaped<br/><em>into systems.</em></h1><p className="profile-lead">Mechanical and thermal engineer, analyst and independent creator working across engineering, AI infrastructure and technology concepts.</p><div className="profile-actions"><a href="#experience" className="profile-primary">Explore my profile ↗</a><a href="https://github.com/axali-sys/Unity-AI-Voice-Interface" target="_blank" rel="noreferrer">GitHub portfolio ↗</a></div></div>
-        <div className="profile-monogram" aria-label="PRO-FILE identity mark"><span className="profile-ring"><b>AB</b></span><small>PROFESSIONAL PROFILE / 001</small></div>
+        <div className="profile-monogram" aria-label="PRO-FILE identity mark"><span className="profile-ring"><svg className="profile-person-mark" viewBox="0 0 120 120" role="img" aria-label="Human profile symbol"><circle cx="60" cy="39" r="17" fill="none" stroke="currentColor" strokeWidth="5"/><path d="M25 101c3-22 17-34 35-34s32 12 35 34" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round"/><path d="M8 60h104" fill="none" stroke="currentColor" strokeWidth="1.5" opacity=".55"/></svg></span><small>PROFESSIONAL PROFILE / 001</small></div>
       </div>
       <div className="profile-meta"><span>MECHANICAL & THERMAL ENGINEERING</span><span>INDEPENDENT TECHNOLOGY DEVELOPMENT</span><span>RESEARCH & SYSTEMS THINKING</span></div>
     </section>
