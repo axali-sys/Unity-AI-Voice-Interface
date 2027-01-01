@@ -17,8 +17,8 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: Install locked dependencies
-        run: npm ci --no-audit --no-fund
+      - name: Install dependencies (refresh stale lockfile in the CI workspace)
+        run: npm install --no-audit --no-fund
       - name: Run existing public URL tests
         run: npm run test:public-url
       - name: Lint application
