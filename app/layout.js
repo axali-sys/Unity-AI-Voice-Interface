@@ -1,11 +1,11 @@
 export const metadata = {
-  title: "Axaliai — General AI Infrastructure",
-  description: "Axaliai is an evolving AI infrastructure ecosystem for connected intelligence, orchestration and interoperability.",
+  title: "Azali Bol — Professional Profile",
+  description: "Professional profile of Azali Bol — mechanical and thermal engineer, analyst and independent technology creator.",
   openGraph: {
-    title: "Axaliai — General AI Infrastructure",
-    description: "An evolving ecosystem for connected intelligence, orchestration and interoperability.",
-    siteName: "Axaliai",
-    type: "website",
+    title: "Azali Bol — Professional Profile",
+    description: "Engineering, analysis, oilfield contracting experience and independent technology development.",
+    siteName: "Azali Bol",
+    type: "profile",
   },
 };
 
