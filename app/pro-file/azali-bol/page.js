@@ -55,10 +55,18 @@ const capabilities = [
 
 function IdentityMark() {
   return (
-    <svg viewBox="0 0 48 48" aria-hidden="true">
-      <circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" strokeWidth="1.8" />
-      <path d="M3 24h42" fill="none" stroke="currentColor" strokeWidth="1.5" />
-      <path d="M15 39c1-8 4-12 9-12s8 4 9 12M24 24a6 6 0 1 0 0-12 6 6 0 0 0 0 12" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+    <svg viewBox="0 0 100 100" role="img" aria-label="PRO-FILE emblem: metallic profile P with a person silhouette and tilted blue orbital ring">
+      <defs>
+        <linearGradient id="profileMetal" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#f4f7fb" />
+          <stop offset="48%" stopColor="#9ba9b9" />
+          <stop offset="100%" stopColor="#e4ebf3" />
+        </linearGradient>
+      </defs>
+      <ellipse cx="50" cy="50" rx="43" ry="24" transform="rotate(-17 50 50)" fill="none" stroke="#58aaff" strokeWidth="3.2" />
+      <path d="M29 83V17h26c17 0 27 10 27 25S72 67 55 67H44v16H29Zm15-30h10c9 0 14-4 14-11s-5-11-14-11H44v22Z" fill="url(#profileMetal)" />
+      <circle cx="55" cy="35" r="6.2" fill="#101a27" />
+      <path d="M44 56c1.5-9 5.1-13 11-13s9.5 4 11 13" fill="#101a27" />
     </svg>
   );
 }
