@@ -402,3 +402,21 @@ input {
  .ax-nav nav a{font-size:10px}
  .ax-nav-cta{padding:9px 11px;font-size:9px}
 }
+
+
+/* Axaliai portfolio directory */
+.ax-product-list article{display:grid;grid-template-columns:54px minmax(190px,.8fr) minmax(0,1.5fr);gap:20px;align-items:start;padding:23px 10px;border-bottom:1px solid var(--aline)}
+.ax-product-list article>span{color:var(--aqua);font-size:10px;padding-top:5px}
+.ax-product-name b,.ax-product-name small,.ax-product-detail small{display:block}
+.ax-product-name b{font-size:18px;letter-spacing:-.02em}
+.ax-product-name small{font-size:9px;color:#8293a5;margin-top:7px}
+.ax-product-detail p{font-size:11px;line-height:1.7;color:var(--amut);margin:0 0 10px;max-width:650px}
+.ax-product-detail small{font-size:8px;letter-spacing:.14em;color:var(--aqua)}
+.ax-portfolio-note{max-width:760px;color:#718092;font-size:10px;line-height:1.8;margin-top:22px}
+@media(max-width:680px){
+ .ax-product-list article{grid-template-columns:28px minmax(0,1fr);gap:10px;padding:20px 2px}
+ .ax-product-name{min-width:0}
+ .ax-product-name b{font-size:16px}
+ .ax-product-detail{grid-column:2}
+ .ax-product-detail p{font-size:11px}
+}
