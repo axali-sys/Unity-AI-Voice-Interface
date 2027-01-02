@@ -1,0 +1,25 @@
+name: Axaliai and PRO-FILE recovery checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [recovery/axaliai-pro-file-2027-01]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies (refresh stale lockfile in the CI workspace)
+        run: npm install --no-audit --no-fund
+      - name: Run existing public URL tests
+        run: npm run test:public-url
+      - name: Build Next.js application
+        run: npm run build
