@@ -381,3 +381,24 @@ input {
  .profile-project-heading span{display:block;margin-top:7px}
  .profile-capability-grid{grid-template-columns:1fr}
 }
+
+
+/* Axaliai navigation: keep section access available on compact screens */
+.ax-nav{position:sticky;top:0;background:rgba(7,11,18,.94);backdrop-filter:blur(16px)}
+.ax-nav nav{scrollbar-width:none}
+.ax-nav nav::-webkit-scrollbar{display:none}
+.ax-nav nav a{white-space:nowrap}
+@media(max-width:1050px){
+ .ax-nav{flex-wrap:wrap;height:auto;min-height:72px;gap:0 18px;padding-top:12px;padding-bottom:10px}
+ .ax-nav nav{display:flex;order:3;width:100%;overflow-x:auto;gap:22px;padding:12px 0 5px}
+ .ax-nav-cta{margin-left:auto}
+}
+@media(max-width:560px){
+ .ax-nav{padding-inline:18px}
+ .ax-brand{font-size:12px;gap:9px}
+ .ax-brand small{font-size:7px}
+ .ax-mark{width:34px;height:34px}
+ .ax-nav nav{gap:18px}
+ .ax-nav nav a{font-size:10px}
+ .ax-nav-cta{padding:9px 11px;font-size:9px}
+}
