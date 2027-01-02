@@ -15,7 +15,7 @@ const projects = [
 export default function ProfilePage() {
   return <main className="profile-site">
     <header className="profile-nav">
-      <a className="profile-brand" href="/"><span className="profile-orbit"><i></i></span><span>PRO-FILE<small>AZALI BOL · PROFESSIONAL PROFILE</small></span></a>
+      <a className="profile-brand" href="/"><span className="profile-orbit" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="M2 24h44M15 39c1-8 4-12 9-12s8 4 9 12M24 24a6 6 0 1 0 0-12 6 6 0 0 0 0 12" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"/></svg></span><span>PRO-FILE<small>AZALI BOL · PROFESSIONAL PROFILE</small></span></a>
       <nav><a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
       <a className="profile-back" href="/">AXALIAI ↗</a>
     </header>
@@ -23,7 +23,7 @@ export default function ProfilePage() {
       <p className="profile-eyebrow">ENGINEERING · ANALYSIS · TECHNOLOGY</p>
       <div className="profile-hero-grid">
         <div><h1>Ideas shaped<br/><em>into systems.</em></h1><p className="profile-lead">Mechanical and thermal engineer, analyst and independent creator working across engineering, AI infrastructure and technology concepts.</p><div className="profile-actions"><a href="#experience" className="profile-primary">Explore my profile ↗</a><a href="https://github.com/axali-sys/Unity-AI-Voice-Interface" target="_blank" rel="noreferrer">GitHub portfolio ↗</a></div></div>
-        <div className="profile-monogram" aria-label="PRO-FILE identity mark"><span className="profile-ring"><svg className="profile-person-mark" viewBox="0 0 120 120" role="img" aria-label="Human profile symbol"><circle cx="60" cy="39" r="17" fill="none" stroke="currentColor" strokeWidth="5"/><path d="M25 101c3-22 17-34 35-34s32 12 35 34" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round"/><path d="M8 60h104" fill="none" stroke="currentColor" strokeWidth="1.5" opacity=".55"/></svg></span><small>PROFESSIONAL PROFILE / 001</small></div>
+        <div className="profile-monogram" aria-label="PRO-FILE identity mark"><span className="profile-ring"><svg className="profile-person-mark" viewBox="0 0 180 180" role="img" aria-label="PRO-FILE human profile and orbit symbol"><circle cx="90" cy="90" r="67" fill="none" stroke="currentColor" strokeWidth="2.2"/><path d="M8 90h164" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M58 147c4-31 15-47 32-47s28 16 32 47" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round"/><circle cx="90" cy="73" r="20" fill="none" stroke="currentColor" strokeWidth="6"/></svg></span><small>PROFESSIONAL PROFILE / 001</small></div>
       </div>
       <div className="profile-meta"><span>MECHANICAL & THERMAL ENGINEERING</span><span>INDEPENDENT TECHNOLOGY DEVELOPMENT</span><span>RESEARCH & SYSTEMS THINKING</span></div>
     </section>
