@@ -420,3 +420,16 @@ input {
  .ax-product-detail{grid-column:2}
  .ax-product-detail p{font-size:11px}
 }
+
+
+/* Axaliai portfolio destinations */
+.ax-product-list>article{display:grid;grid-template-columns:70px 220px minmax(0,1fr);gap:18px;padding:21px 10px;border-bottom:1px solid var(--aline);align-items:center}
+.ax-product-name{display:grid;gap:5px}
+.ax-product-detail{display:grid;gap:8px}
+.ax-product-link,.ax-product-pending{font-size:10px;letter-spacing:.02em}
+.ax-product-link{color:var(--aqua);width:max-content;border-bottom:1px solid #4da3ff55;padding-bottom:3px}
+.ax-product-pending{color:#78899a}
+@media(max-width:760px){
+  .ax-product-list>article{grid-template-columns:32px minmax(0,1fr);gap:10px;padding:18px 4px}
+  .ax-product-detail{grid-column:2}
+}
