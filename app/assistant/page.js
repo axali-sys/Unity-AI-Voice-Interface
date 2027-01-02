@@ -92,7 +92,12 @@ export default function Home() {
     <main className="page-shell">
       <aside className="sidebar">
         <div className="brand-block">
-          <div className="brand-mark">A</div>
+          <div className="brand-mark" aria-label="Axaliai identity mark">
+            <svg viewBox="0 0 48 48" role="img" aria-hidden="true">
+              <circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" strokeWidth="1.8" />
+              <path d="M3 24h42M15 39c1-8 4-12 9-12s8 4 9 12M24 24a6 6 0 1 0 0-12 6 6 0 0 0 0 12" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+            </svg>
+          </div>
           <div>
             <p className="eyebrow">AXALIAI</p>
             <h1>Assistant</h1>
