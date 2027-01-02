@@ -77,7 +77,7 @@ export default function ProfilePage() {
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </nav>
-        <a className="profile-back" href="/">AXALIAI <span>↗</span></a>
+        <a className="profile-back" href="https://github.com/axali-sys" target="_blank" rel="noreferrer">AXALIAI <span>↗</span></a>
       </header>
 
       <section className="profile-hero" id="profile">
@@ -195,7 +195,7 @@ export default function ProfilePage() {
       <footer className="profile-footer">
         <span>© {new Date().getFullYear()} Azali Bol / PRO-FILE</span>
         <span>ENGINEERING · ANALYSIS · TECHNOLOGY</span>
-        <a href="/">AXALIAI INFRASTRUCTURE ↗</a>
+        <a href="https://github.com/axali-sys" target="_blank" rel="noreferrer">AXALIAI / PROJECT ECOSYSTEM ↗</a>
       </footer>
     </main>
   );
