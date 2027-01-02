@@ -1,36 +1,202 @@
 export const metadata = {
   title: "PRO-FILE — Azali Bol",
   description: "Professional profile, engineering experience and independent technology work by Azali Bol.",
-  openGraph: { title: "PRO-FILE — Azali Bol", description: "Professional profile, engineering experience and independent technology work by Azali Bol.", type: "profile" },
+  openGraph: {
+    title: "PRO-FILE — Azali Bol",
+    description: "Engineering, analysis and independent technology development.",
+    type: "profile",
+  },
 };
 
 const projects = [
-  { name: "OneAIPlus", type: "AI workspace · enterprise platform", detail: "A unified AI workspace concept bringing model access, orchestration and specialist tools into one environment. Commercial and independent verification remain in progress." },
-  { name: "Unity AI Voice Interface", type: "Voice-first AI interface", detail: "An AI interface and integration project exploring voice interaction, web access and connected AI services." },
-  { name: "XParallel", type: "Interoperability infrastructure", detail: "A proposed infrastructure for connecting independent AI systems, services and execution environments through governed interfaces." },
-  { name: "NOLEDGE", type: "Structural knowledge research", detail: "An independent knowledge-structure framework exploring formal organization, representation and retrieval of information." },
-  { name: "NexAI · IDEAS · Legal AI · Prolinkducer", type: "Independent concepts and products", detail: "Additional product explorations across AI assistance, ideas exchange, legal technology and creator infrastructure. Each remains a distinct project." },
+  {
+    number: "01",
+    name: "OneAIPlus",
+    category: "AI workspace · enterprise platform",
+    description: "A unified AI workspace direction bringing model access, orchestration and specialist tools into one environment. External verification and commercial launch remain separate milestones.",
+    status: "Product development",
+  },
+  {
+    number: "02",
+    name: "Unity AI Voice Interface",
+    category: "Voice-first AI interface",
+    description: "An AI interface project exploring voice interaction, web roaming and integration with connected AI services.",
+    status: "Independent technology project",
+  },
+  {
+    number: "03",
+    name: "XParallel",
+    category: "Interoperability infrastructure",
+    description: "An infrastructure concept for connecting independent AI systems, services and execution environments through governed interfaces.",
+    status: "Infrastructure research",
+  },
+  {
+    number: "04",
+    name: "NOLEDGE",
+    category: "Structural knowledge research",
+    description: "An independent framework exploring formal organization, representation and retrieval of information.",
+    status: "Research and development",
+  },
+  {
+    number: "05",
+    name: "Other ventures",
+    category: "NexAI · IDEAS · Legal AI · Prolinkducer",
+    description: "Distinct explorations across AI assistance, ideas exchange, legal technology and creator infrastructure.",
+    status: "Separate projects",
+  },
 ];
 
+const capabilities = [
+  ["Engineering analysis", "Mechanical systems, thermal processes and practical problem-solving."],
+  ["Systems thinking", "Breaking complex ideas into structures, interfaces and workable development paths."],
+  ["AI infrastructure", "Exploring orchestration, interoperability, knowledge systems and human-controlled execution."],
+  ["Product development", "Translating early concepts into defined products, workflows and technical requirements."],
+];
+
+function IdentityMark() {
+  return (
+    <svg viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" strokeWidth="1.8" />
+      <path d="M3 24h42" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      <path d="M15 39c1-8 4-12 9-12s8 4 9 12M24 24a6 6 0 1 0 0-12 6 6 0 0 0 0 12" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 export default function ProfilePage() {
-  return <main className="profile-site">
-    <header className="profile-nav">
-      <a className="profile-brand" href="/"><span className="profile-orbit" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="M2 24h44M15 39c1-8 4-12 9-12s8 4 9 12M24 24a6 6 0 1 0 0-12 6 6 0 0 0 0 12" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"/></svg></span><span>PRO-FILE<small>AZALI BOL · PROFESSIONAL PROFILE</small></span></a>
-      <nav><a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-      <a className="profile-back" href="/">AXALIAI ↗</a>
-    </header>
-    <section className="profile-hero" id="profile">
-      <p className="profile-eyebrow">ENGINEERING · ANALYSIS · TECHNOLOGY</p>
-      <div className="profile-hero-grid">
-        <div><h1>Ideas shaped<br/><em>into systems.</em></h1><p className="profile-lead">Mechanical and thermal engineer, analyst and independent creator working across engineering, AI infrastructure and technology concepts.</p><div className="profile-actions"><a href="#experience" className="profile-primary">Explore my profile ↗</a><a href="https://github.com/axali-sys/Unity-AI-Voice-Interface" target="_blank" rel="noreferrer">GitHub portfolio ↗</a></div></div>
-        <div className="profile-monogram" aria-label="PRO-FILE identity mark"><span className="profile-ring"><svg className="profile-person-mark" viewBox="0 0 180 180" role="img" aria-label="PRO-FILE human profile and orbit symbol"><circle cx="90" cy="90" r="67" fill="none" stroke="currentColor" strokeWidth="2.2"/><path d="M8 90h164" fill="none" stroke="currentColor" strokeWidth="2"/><path d="M58 147c4-31 15-47 32-47s28 16 32 47" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round"/><circle cx="90" cy="73" r="20" fill="none" stroke="currentColor" strokeWidth="6"/></svg></span><small>PROFESSIONAL PROFILE / 001</small></div>
-      </div>
-      <div className="profile-meta"><span>MECHANICAL & THERMAL ENGINEERING</span><span>INDEPENDENT TECHNOLOGY DEVELOPMENT</span><span>RESEARCH & SYSTEMS THINKING</span></div>
-    </section>
-    <section className="profile-section" id="experience"><p className="profile-eyebrow">01 / PROFESSIONAL BACKGROUND</p><h2>Engineering foundations.<br/><em>Systems-level thinking.</em></h2><div className="profile-columns"><article><small>EDUCATION</small><h3>Mechanical & Thermal Engineering</h3><p>Engineering degree completed in 2021, with a foundation in mechanical systems, thermal processes and practical engineering analysis.</p></article><article><small>INDUSTRY EXPERIENCE</small><h3>Oilfield contracting</h3><p>Professional contracting experience associated with Dietsmann and SPOC. Interested in returning to oilfield engineering and operations work.</p></article><article><small>WORKING APPROACH</small><h3>Analyst and creator</h3><p>Focus on understanding complex systems, structuring ideas, comparing technical approaches and translating concepts into practical development paths.</p></article></div></section>
-    <section className="profile-section profile-projects" id="projects"><p className="profile-eyebrow">02 / SELECTED TECHNOLOGY WORK</p><h2>Independent projects.<br/><em>Distinct identities.</em></h2><div className="profile-project-list">{projects.map((p,i)=><article key={p.name}><span>0{i+1}</span><div><h3>{p.name}</h3><small>{p.type}</small><p>{p.detail}</p></div><b>↗</b></article>)}</div></section>
-    <section className="profile-section profile-focus"><p className="profile-eyebrow">03 / CURRENT DIRECTION</p><h2>Building at the intersection<br/><em>of engineering and intelligence.</em></h2><p>My current work explores how AI systems, knowledge infrastructure and independent services can work together while retaining clear identities, human control and verifiable capabilities. Research ideas and planned capabilities are distinguished from tested or commercially available products.</p></section>
-    <section className="profile-contact" id="contact"><p className="profile-eyebrow">04 / PROFESSIONAL ENQUIRIES</p><h2>Open to meaningful<br/><em>professional connections.</em></h2><p>For engineering opportunities, project collaboration, technology licensing or partnership discussions.</p><a href="https://github.com/axali-sys" target="_blank" rel="noreferrer">Connect through GitHub ↗</a></section>
-    <footer className="profile-footer"><span>© {new Date().getFullYear()} Azali Bol · PRO-FILE</span><a href="/">Axaliai infrastructure ↗</a></footer>
-  </main>;
+  return (
+    <main className="profile-site">
+      <header className="profile-nav">
+        <a className="profile-brand" href="/" aria-label="Axaliai home">
+          <span className="profile-orbit"><IdentityMark /></span>
+          <span>PRO-FILE<small>AZALI BOL / PROFESSIONAL PROFILE</small></span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#profile">Overview</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a className="profile-back" href="/">AXALIAI <span>↗</span></a>
+      </header>
+
+      <section className="profile-hero" id="profile">
+        <div className="profile-hero-top">
+          <p className="profile-eyebrow"><span className="profile-live-dot" /> ENGINEERING / ANALYSIS / TECHNOLOGY</p>
+          <span className="profile-index">INDEPENDENT PROFILE — 001</span>
+        </div>
+        <div className="profile-hero-grid">
+          <div className="profile-hero-copy">
+            <h1>Ideas shaped<br /><em>into systems.</em></h1>
+            <p className="profile-lead">Mechanical and thermal engineer, analyst and independent creator working across engineering, AI infrastructure and technology concepts.</p>
+            <div className="profile-actions">
+              <a href="#experience" className="profile-primary">Explore profile <span>↗</span></a>
+              <a href="https://github.com/axali-sys/Unity-AI-Voice-Interface" target="_blank" rel="noreferrer" className="profile-secondary">View GitHub work ↗</a>
+            </div>
+          </div>
+          <div className="profile-identity-panel">
+            <div className="profile-monogram">
+              <span className="profile-ring"><IdentityMark /></span>
+              <span className="profile-mark-caption">PERSON / IDEAS / SYSTEMS</span>
+            </div>
+            <div className="profile-identity-caption">
+              <span>PROFILE ID</span><strong>AB—001</strong>
+              <span>DISCIPLINE</span><strong>ENGINEERING + TECHNOLOGY</strong>
+            </div>
+          </div>
+        </div>
+        <div className="profile-meta">
+          <span>MECHANICAL & THERMAL ENGINEERING</span>
+          <span>OILFIELD CONTRACTING EXPERIENCE</span>
+          <span>INDEPENDENT TECHNOLOGY DEVELOPMENT</span>
+        </div>
+      </section>
+
+      <section className="profile-section" id="experience">
+        <div className="profile-section-heading">
+          <p className="profile-eyebrow">01 / PROFESSIONAL BACKGROUND</p>
+          <span className="profile-section-note">FOUNDATION & EXPERIENCE</span>
+        </div>
+        <h2>Engineering foundations.<br /><em>Systems-level thinking.</em></h2>
+        <div className="profile-experience-grid">
+          <article className="profile-experience-card">
+            <span className="profile-card-number">01</span>
+            <p className="profile-card-label">EDUCATION</p>
+            <h3>Mechanical & Thermal Engineering</h3>
+            <p>Engineering degree completed in 2021, with a foundation in mechanical systems, thermal processes and practical engineering analysis.</p>
+            <span className="profile-card-foot">ACADEMIC FOUNDATION / 2021</span>
+          </article>
+          <article className="profile-experience-card">
+            <span className="profile-card-number">02</span>
+            <p className="profile-card-label">INDUSTRY</p>
+            <h3>Oilfield contracting</h3>
+            <p>Professional contracting experience associated with Dietsmann and SPOC, contributing to an understanding of industrial and operational environments.</p>
+            <span className="profile-card-foot">ENERGY / INDUSTRIAL ENVIRONMENTS</span>
+          </article>
+          <article className="profile-experience-card">
+            <span className="profile-card-number">03</span>
+            <p className="profile-card-label">APPROACH</p>
+            <h3>Analyst and creator</h3>
+            <p>Focused on understanding complex systems, structuring ideas, comparing technical approaches and translating concepts into practical development paths.</p>
+            <span className="profile-card-foot">ANALYSIS / SYSTEM DESIGN</span>
+          </article>
+        </div>
+      </section>
+
+      <section className="profile-section profile-projects" id="projects">
+        <div className="profile-section-heading">
+          <p className="profile-eyebrow">02 / SELECTED TECHNOLOGY WORK</p>
+          <span className="profile-section-note">A PORTFOLIO OF DISTINCT IDENTITIES</span>
+        </div>
+        <h2>Independent projects.<br /><em>Connected by ideas.</em></h2>
+        <p className="profile-section-intro">A selection of projects and research directions. Each has its own purpose and development path; planned capabilities are not presented as independently verified services.</p>
+        <div className="profile-project-list">
+          {projects.map((project) => (
+            <article key={project.number} className="profile-project-card">
+              <span className="profile-project-number">{project.number}</span>
+              <div className="profile-project-main">
+                <div className="profile-project-heading">
+                  <h3>{project.name}</h3>
+                  <span>{project.category}</span>
+                </div>
+                <p>{project.description}</p>
+                <small>{project.status}</small>
+              </div>
+              <span className="profile-project-arrow" aria-hidden="true">↗</span>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="profile-section profile-capabilities" id="capabilities">
+        <div className="profile-section-heading">
+          <p className="profile-eyebrow">03 / AREAS OF WORK</p>
+          <span className="profile-section-note">PRACTICE & EXPLORATION</span>
+        </div>
+        <h2>From technical foundations<br /><em>to new possibilities.</em></h2>
+        <div className="profile-capability-grid">
+          {capabilities.map(([title, description], index) => (
+            <article key={title}>
+              <span>0{index + 1}</span>
+              <h3>{title}</h3>
+              <p>{description}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="profile-contact" id="contact">
+        <p className="profile-eyebrow">04 / PROFESSIONAL ENQUIRIES</p>
+        <h2>Open to meaningful<br /><em>professional connections.</em></h2>
+        <p>For engineering opportunities, project collaboration, technology licensing or partnership discussions.</p>
+        <a href="https://github.com/axali-sys" target="_blank" rel="noreferrer">Connect through GitHub <span>↗</span></a>
+      </section>
+
+      <footer className="profile-footer">
+        <span>© {new Date().getFullYear()} Azali Bol / PRO-FILE</span>
+        <span>ENGINEERING · ANALYSIS · TECHNOLOGY</span>
+        <a href="/">AXALIAI INFRASTRUCTURE ↗</a>
+      </footer>
+    </main>
+  );
 }
